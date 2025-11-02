@@ -38,3 +38,26 @@ ninjaTwo = {
 	age: 2,
 	name: "Theo",
 }
+// Function Basics
+let greet: Function
+greet = () => {
+	console.log("Hello world")
+}
+
+const add = (a: number, b: number) => {
+	console.log(a + b)
+}
+
+add(5, 20)
+
+const addOptional = (a: number, b: number, c?: string | number) => {
+	console.log(a + b)
+}
+
+addOptional(5, 20)
+
+const addDefault = (a: number, b: number, c: string | number = 5) => {
+	console.log(a + b)
+}
+
+addDefault(5, 20)
